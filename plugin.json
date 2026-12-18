@@ -1,0 +1,18 @@
+{
+  "name": "tapnow",
+  "displayName": "TapNow Remote",
+  "version": "0.1.0",
+  "description": "Control TapNow Creative OS from any Mac, Windows, or Linux machine — bundles official TapNow MCP, an isolated Chrome uploader for local MP4 reference videos, cost-guarded production SOPs, and an optional PocketAgents mobile control panel.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my TapNow connection, Tapies balance, and recent canvas projects",
+    "Audit local clay animatics and design sheets, upload them to TapNow, and quote a 15s 480p draft",
+    "Upgrade my approved TapNow draft video to 1080p final and monitor progress until ready"
+  ],
+  "author": {
+    "name": "oscarka",
+    "url": "https://github.com/oscarka"
+  },
+  "homepage": "https://github.com/oscarka/tapnow-remote",
+  "repository": "https://github.com/oscarka/tapnow-remote"
+}

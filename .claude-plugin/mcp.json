@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "tapnow-api": {
+      "type": "http",
+      "url": "https://mcp.tapnow.ai/api/agent-gateway/mcp/general/mcp"
+    },
+    "tapnow-web": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/browser-mcp-launcher.mjs"
+      ]
+    }
+  }
+}

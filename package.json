@@ -1,0 +1,54 @@
+{
+  "name": "tapnow-remote",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Cross-platform TapNow Studio plugin for Antigravity, Claude Code, OpenAI Codex & PocketAgents — official TapNow MCP + isolated Chrome MP4 uploader + mobile PocketAgents v1.1 quick-action panel.",
+  "author": {
+    "name": "oscarka",
+    "url": "https://github.com/oscarka"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oscarka/tapnow-remote"
+  },
+  "homepage": "https://github.com/oscarka/tapnow-remote",
+  "bin": {
+    "tapnow-remote": "scripts/cli.mjs"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "plugin.json",
+    "mcp_config.json",
+    ".claude-plugin/**/*",
+    ".codex-plugin/**/*",
+    ".agents/plugins/**/*",
+    "assets/logo.svg",
+    "skills/**/*",
+    "lib/**/*",
+    "scripts/**/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/cli.mjs setup",
+    "login": "node scripts/cli.mjs login",
+    "panel": "node scripts/cli.mjs panel",
+    "doctor": "node scripts/cli.mjs doctor",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "tapnow",
+    "pocketagents",
+    "mcp",
+    "antigravity-plugin",
+    "claude-code-plugin",
+    "codex-plugin",
+    "seedance",
+    "kling",
+    "ai-video"
+  ]
+}

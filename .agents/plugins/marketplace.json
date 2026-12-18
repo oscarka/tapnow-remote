@@ -1,0 +1,20 @@
+{
+  "name": "tapnow-remote",
+  "interface": {
+    "displayName": "TapNow Studio"
+  },
+  "plugins": [
+    {
+      "name": "tapnow-remote",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Creative & Media"
+    }
+  ]
+}

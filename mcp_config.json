@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://mcp.tapnow.ai/api/agent-gateway/mcp/general/mcp",
+      "timeoutSeconds": 600
+    },
+    "web": {
+      "command": "node",
+      "args": [
+        "scripts/browser-mcp-launcher.mjs"
+      ],
+      "timeoutSeconds": 300
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "tapnow-remote",
+  "owner": {
+    "name": "oscarka"
+  },
+  "metadata": {
+    "description": "Standalone TapNow Studio plugin compatible with PocketAgents, Antigravity, Claude Code, and Codex.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "tapnow-remote",
+      "source": "./",
+      "description": "Control TapNow Creative OS from any machine with official TapNow MCP, isolated Chrome MP4 upload, and optional PocketAgents mobile controls.",
+      "version": "0.1.0",
+      "author": {
+        "name": "oscarka"
+      },
+      "homepage": "https://github.com/oscarka/tapnow-remote",
+      "repository": "https://github.com/oscarka/tapnow-remote",
+      "license": "MIT",
+      "category": "creative",
+      "keywords": [
+        "tapnow",
+        "pocketagents",
+        "mcp",
+        "video"
+      ]
+    }
+  ]
+}
