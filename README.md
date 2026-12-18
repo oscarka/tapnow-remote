@@ -16,9 +16,18 @@
 
 ---
 
-## Quick Start (Any Mac / Windows / Linux Machine)
+## Quick Start (Phone One-Tap or Any Mac / Windows / Linux Machine)
 
-### 1. Run the Cross-Platform Setup Wizard
+### 0. Recommended: Install Directly from Your Phone in PocketAgents
+
+1. Open **PocketAgents → Settings → Extensions → ➕ Install from GitHub**.
+2. Paste `https://github.com/oscarka/tapnow-remote` and run the zero-trust security preview.
+3. Confirm the pinned commit SHA — PocketAgents automatically installs:
+   - The **TapNow Studio interactive mobile drawer** (live Tapies balance vs. cost comparison, model/resolution/duration/audio selectors, reference asset picker, mobile photo & MP4 upload);
+   - The **computer-side companion components** (TapNow skills, official remote MCP, and the isolated Chrome local MP4 uploader).
+4. Future updates: tap **↻ Check Updates** in PocketAgents Settings to preview & upgrade both mobile UI and host components atomically.
+
+### 1. Or Run the Cross-Platform CLI Setup Wizard
 
 ```bash
 npx github:oscarka/tapnow-remote setup

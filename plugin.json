@@ -1,7 +1,7 @@
 {
   "name": "tapnow",
   "displayName": "TapNow Remote",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Control TapNow Creative OS from any Mac, Windows, or Linux machine — bundles official TapNow MCP, an isolated Chrome uploader for local MP4 reference videos, cost-guarded production SOPs, and an optional PocketAgents mobile control panel.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

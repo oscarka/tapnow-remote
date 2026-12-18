@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "tapnow",
+  "name": "TapNow Studio",
+  "shortLabel": "🎬 TapNow",
+  "icon": "🎬",
+  "version": "0.2.0",
+  "description": "手机端 TapNow 可视化创作工作台：自动核价与余额对比、视频/出图参数选型、图片与 MP4 素材直传入库，并自动同步安装电脑端 TapNow 技能、官方 MCP 与本地 MP4 上传小组件。",
+  "toolSubscriptions": [
+    "tapnow",
+    "tapnow:*",
+    "api:*",
+    "get_tapies_balance",
+    "estimate_generation_cost",
+    "find_library_assets",
+    "find_library_folders",
+    "upload_image",
+    "create_video",
+    "create_image",
+    "get_production_result",
+    "save_to_library",
+    "resize_for_platform",
+    "list_visual_projects"
+  ],
+  "companionAntigravityPlugin": {
+    "dir": "tapnow",
+    "description": "同步安装 TapNow 制片技能、官方远程 MCP 与隔离 Chrome MP4 上传组件到电脑端"
+  },
+  "hostComponents": [
+    {
+      "id": "browser-mp4-uploader",
+      "name": "本地 MP4 上传素材库组件 (隔离 Chrome)",
+      "entry": "scripts/browser-mcp-launcher.mjs",
+      "purpose": "补齐 TapNow 官方 MCP 暂不支持的本地 MP4/MOV 视频上传至素材库能力（独立浏览器目录，绝不访问日常浏览器 Cookie）"
+    }
+  ],
+  "studioPanel": {
+    "title": "TapNow 创作工作台",
+    "modes": [
+      {
+        "id": "video",
+        "label": "🎬 生成视频",
+        "fields": [
+          {
+            "key": "model",
+            "label": "视频模型",
+            "type": "select",
+            "default": "seedance-2.5-draft",
+            "options": [
+              { "value": "seedance-2.5-draft", "label": "Seedance 2.5 Draft（小样省点）" },
+              { "value": "seedance-2.5", "label": "Seedance 2.5（高清正式版）" },
+              { "value": "kling-4.0", "label": "Kling 4.0" }
+            ]
+          },
+          {
+            "key": "resolution",
+            "label": "清晰度",
+            "type": "select",
+            "default": "480p",
+            "options": [
+              { "value": "480p", "label": "480p 小样" },
+              { "value": "720p", "label": "720p 标准" },
+              { "value": "1080p", "label": "1080p 高清" }
+            ]
+          },
+          {
+            "key": "aspect_ratio",
+            "label": "画幅比例",
+            "type": "select",
+            "default": "16:9",
+            "options": [
+              { "value": "16:9", "label": "16:9 横屏" },
+              { "value": "9:16", "label": "9:16 竖屏" },
+              { "value": "1:1", "label": "1:1 方形" }
+            ]
+          },
+          {
+            "key": "duration",
+            "label": "时长（秒）",
+            "type": "select",
+            "default": "15",
+            "options": [
+              { "value": "5", "label": "5s" },
+              { "value": "10", "label": "10s" },
+              { "value": "15", "label": "15s" }
+            ]
+          },
+          {
+            "key": "generate_audio",
+            "label": "🔊 生成原生配乐与音效",
+            "type": "toggle",
+            "default": true
+          }
+        ],
+        "quotePromptTemplate": "请先调用 TapNow get_tapies_balance 和 estimate_generation_cost，为以下视频参数查询实时余额并估算所需 Tapies（先不要扣费提交）：\n- 模式：{mode_label}\n- 模型：{model}\n- 清晰度：{resolution}\n- 画幅：{aspect_ratio}\n- 时长：{duration}s\n- 原生音效：{generate_audio}\n- 参考素材：{assets}\n- 提示词：{prompt}",
+        "executePromptTemplate": "我已确认费用与参数，请立即调用 TapNow create_video 提交生成，并自动轮询 get_production_result 直到出片并返回观看链接：\n- 模型：{model}\n- 清晰度：{resolution}\n- 画幅：{aspect_ratio}\n- 时长：{duration}s\n- 原生音效：{generate_audio}\n- 参考素材：{assets}\n- 提示词：{prompt}"
+      },
+      {
+        "id": "image",
+        "label": "🖼️ 生成图片 / 分镜图",
+        "fields": [
+          {
+            "key": "model",
+            "label": "出图模型",
+            "type": "select",
+            "default": "nano-banana-pro",
+            "options": [
+              { "value": "nano-banana-pro", "label": "Nano Banana Pro" },
+              { "value": "seedream-4.5", "label": "Seedream 4.5" }
+            ]
+          },
+          {
+            "key": "resolution",
+            "label": "分辨率",
+            "type": "select",
+            "default": "2K",
+            "options": [
+              { "value": "1K", "label": "1K 快速" },
+              { "value": "2K", "label": "2K 高清" },
+              { "value": "4K", "label": "4K 超清" }
+            ]
+          },
+          {
+            "key": "aspect_ratio",
+            "label": "画幅比例",
+            "type": "select",
+            "default": "16:9",
+            "options": [
+              { "value": "16:9", "label": "16:9 横屏" },
+              { "value": "9:16", "label": "9:16 竖屏" },
+              { "value": "1:1", "label": "1:1 方形" }
+            ]
+          }
+        ],
+        "quotePromptTemplate": "请先调用 TapNow get_tapies_balance 和 estimate_generation_cost，为以下出图方案查询实时余额并估算所需 Tapies（先不要扣费提交）：\n- 模型：{model}\n- 分辨率：{resolution}\n- 画幅：{aspect_ratio}\n- 参考素材：{assets}\n- 提示词：{prompt}",
+        "executePromptTemplate": "我已确认费用与参数，请立即调用 TapNow create_image 生成图片并返回高清预览链接：\n- 模型：{model}\n- 分辨率：{resolution}\n- 画幅：{aspect_ratio}\n- 参考素材：{assets}\n- 提示词：{prompt}"
+      }
+    ],
+    "uploadTargets": [
+      {
+        "id": "image_ref",
+        "label": "🖼️ 传参考图入库",
+        "accept": "image/*",
+        "defaultFolder": "Characters",
+        "promptTemplate": "请调用 TapNow upload_image 将我刚上传的图片「{filename}」上传到素材库文件夹「{folder}」，完成后返回素材 ID 供本次创作直接引用。"
+      },
+      {
+        "id": "mp4_library",
+        "label": "🎞️ 传 MP4 入素材库（电脑组件）",
+        "accept": "video/mp4,video/quicktime,.mp4,.mov",
+        "defaultFolder": "Others",
+        "promptTemplate": "请使用电脑端已安装的 TapNow 本地 MP4 上传小组件（隔离 Chrome），将我刚上传的视频「{filename}」上传到 TapNow 素材库文件夹「{folder}」，完成后回报素材名称与入库状态。"
+      }
+    ],
+    "quickActions": [
+      {
+        "id": "balance",
+        "label": "💰 查余额",
+        "prompt": "请调用 TapNow get_tapies_balance 查询我当前的可用 Tapies 余额、冻结点数与套餐信息。"
+      },
+      {
+        "id": "library",
+        "label": "📚 查素材库",
+        "prompt": "请调用 TapNow find_library_assets 和 find_library_folders 列出我最近的参考图与视频素材。"
+      },
+      {
+        "id": "projects",
+        "label": "🎬 最近项目",
+        "prompt": "请调用 TapNow list_visual_projects 列出我最近的 TapNow 画布项目和状态。"
+      }
+    ],
+    "galleryActions": [
+      {
+        "id": "save_library",
+        "label": "💾 存回素材库",
+        "promptTemplate": "请调用 TapNow save_to_library 将节点 {node_id}（{name}）保存到我的 TapNow 素材库。"
+      },
+      {
+        "id": "upscale_1080p",
+        "label": "✨ 估价升 1080p",
+        "promptTemplate": "基于刚才的成果（节点 {node_id}，项目 {project_id}），请先用 estimate_generation_cost 帮我核算升级到 seedance-2.5 1080p 正式版需要多少 Tapies，确认后再提交。"
+      },
+      {
+        "id": "resize",
+        "label": "📐 改平台尺寸",
+        "promptTemplate": "请调用 TapNow resize_for_platform 为节点 {node_id} 规划适配竖屏 9:16 与横屏 16:9 的构图方案。"
+      }
+    ]
+  }
+}

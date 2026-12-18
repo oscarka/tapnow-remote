@@ -54,9 +54,18 @@ flowchart TD
 
 ---
 
-## 一键安装（任何新电脑 2 分钟跑通）
+## 一键安装（手机端直接安装，或任何新电脑 2 分钟跑通）
 
-### 方式 1：通用一键初始化向导（macOS / Windows / Linux 通用）
+### 方式 0（推荐）：直接在 PocketAgents 手机端一键安装
+
+1. 打开手机端 **PocketAgents → 设置 → 扩展插件 → ➕ 从 GitHub 安装**；
+2. 填入仓库地址：`https://github.com/oscarka/tapnow-remote`，点击 **「安全预检」**；
+3. 核对提交哈希与组件清单并确认后，PocketAgents 会**自动同步完成两层安装**：
+   - **手机端**：立刻解锁 **🎬 TapNow 创作工作台**（余额与预估 Tapies 实时对比、模型/清晰度/画幅/时长/音效点选、参考图勾选、手机直传图片与 MP4 素材入库、成片快捷操作）；
+   - **电脑端**：自动安装伴生 TapNow 制片技能、官方远程 MCP，以及**本地 MP4 隔离 Chrome 上传小组件**（电脑端已登录过一次 TapNow 即可直接使用，无需再敲命令）。
+4. 后续升级：直接点 **「↻ 检查更新」**，发现新提交后一键安全预检升级，手机界面与电脑组件同步更新。
+
+### 方式 1：命令行一键初始化向导（macOS / Windows / Linux 通用）
 
 ```bash
 npx github:oscarka/tapnow-remote setup

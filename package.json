@@ -1,6 +1,6 @@
 {
   "name": "tapnow-remote",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "license": "MIT",
   "description": "Cross-platform TapNow Studio plugin for Antigravity, Claude Code, OpenAI Codex & PocketAgents — official TapNow MCP + isolated Chrome MP4 uploader + mobile PocketAgents v1.1 quick-action panel.",
@@ -20,6 +20,7 @@
     "LICENSE",
     "README.md",
     "README.zh-CN.md",
+    "pocketagents-plugin.json",
     "plugin.json",
     "mcp_config.json",
     ".claude-plugin/**/*",
