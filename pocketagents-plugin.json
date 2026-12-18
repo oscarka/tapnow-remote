@@ -36,6 +36,10 @@
   ],
   "studioPanel": {
     "title": "TapNow 创作工作台",
+    "subtitle": "实时余额对比 · 参数选型 · 素材直传（均经电脑端 TapNow MCP 执行）",
+    "currencyUnit": "Tapies",
+    "supportsAssetLibrary": true,
+    "supportsAttachmentUpload": true,
     "modes": [
       {
         "id": "video",
@@ -142,14 +146,14 @@
         "label": "🖼️ 传参考图入库",
         "accept": "image/*",
         "defaultFolder": "Characters",
-        "promptTemplate": "请调用 TapNow upload_image 将我刚上传的图片「{filename}」上传到素材库文件夹「{folder}」，完成后返回素材 ID 供本次创作直接引用。"
+        "promptTemplate": "请先调用 TapNow find_library_assets 检查素材库文件夹「{folder}」中是否已存在同名图片「{filename}」（避免重复入库）；如尚未存在，请调用 TapNow upload_image 上传我刚从手机发来的图片，必要时再调用 save_to_library 归档到「{folder}」，并返回素材 ID 供本次创作直接引用。"
       },
       {
         "id": "mp4_library",
         "label": "🎞️ 传 MP4 入素材库（电脑组件）",
         "accept": "video/mp4,video/quicktime,.mp4,.mov",
         "defaultFolder": "Others",
-        "promptTemplate": "请使用电脑端已安装的 TapNow 本地 MP4 上传小组件（隔离 Chrome），将我刚上传的视频「{filename}」上传到 TapNow 素材库文件夹「{folder}」，完成后回报素材名称与入库状态。"
+        "promptTemplate": "请先检查 TapNow 素材库文件夹「{folder}」是否已有同名视频「{filename}」（避免重复上传）；如尚未存在，请使用电脑端伴生插件附带的隔离 Chrome MP4 上传组件，将我刚上传的视频上传到「{folder}」，完成后回报素材名称与入库状态。"
       }
     ],
     "quickActions": [
