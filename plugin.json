@@ -1,8 +1,8 @@
 {
   "name": "tapnow",
-  "displayName": "TapNow Remote",
-  "version": "0.2.0",
-  "description": "Control TapNow Creative OS from any Mac, Windows, or Linux machine — bundles official TapNow MCP, an isolated Chrome uploader for local MP4 reference videos, cost-guarded production SOPs, and an optional PocketAgents mobile control panel.",
+  "displayName": "TapNow Studio",
+  "version": "0.2.1",
+  "description": "Official PocketAgents plugin for TapNow Studio — bundles official TapNow MCP, an isolated Chrome uploader for local MP4 reference videos, cost-guarded production SOPs, and the PocketAgents mobile control drawer.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Check my TapNow connection, Tapies balance, and recent canvas projects",
@@ -13,6 +13,6 @@
     "name": "oscarka",
     "url": "https://github.com/oscarka"
   },
-  "homepage": "https://github.com/oscarka/tapnow-remote",
-  "repository": "https://github.com/oscarka/tapnow-remote"
+  "homepage": "https://github.com/oscarka/pocketagents-plugin-tapnow",
+  "repository": "https://github.com/oscarka/pocketagents-plugin-tapnow"
 }

@@ -1,19 +1,20 @@
 {
-  "name": "tapnow-remote",
-  "version": "0.2.0",
+  "name": "pocketagents-plugin-tapnow",
+  "version": "0.2.1",
   "type": "module",
   "license": "MIT",
-  "description": "Cross-platform TapNow Studio plugin for Antigravity, Claude Code, OpenAI Codex & PocketAgents — official TapNow MCP + isolated Chrome MP4 uploader + mobile PocketAgents v1.1 quick-action panel.",
+  "description": "Official PocketAgents plugin for TapNow Studio — mobile cost/balance control drawer, official TapNow MCP, and isolated Chrome local MP4 uploader for Antigravity, Claude Code & Codex.",
   "author": {
     "name": "oscarka",
     "url": "https://github.com/oscarka"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/oscarka/tapnow-remote"
+    "url": "https://github.com/oscarka/pocketagents-plugin-tapnow"
   },
-  "homepage": "https://github.com/oscarka/tapnow-remote",
+  "homepage": "https://github.com/oscarka/pocketagents-plugin-tapnow",
   "bin": {
+    "pocketagents-plugin-tapnow": "scripts/cli.mjs",
     "tapnow-remote": "scripts/cli.mjs"
   },
   "files": [
@@ -42,6 +43,7 @@
     "test": "node --test test/*.test.mjs"
   },
   "keywords": [
+    "pocketagents-plugin",
     "tapnow",
     "pocketagents",
     "mcp",

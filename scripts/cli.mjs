@@ -132,12 +132,12 @@ export function parseFlags(argv = []) {
 
 function printHelp() {
   const version = readPkgVersion()
-  console.log(`tapnow-remote v${version}
+  console.log(`pocketagents-plugin-tapnow (TapNow Studio) v${version}
 
-Cross-platform TapNow Studio plugin for Antigravity, Claude Code, Codex & PocketAgents.
+Official PocketAgents plugin for TapNow Studio (also works with Antigravity, Claude Code & Codex).
 
 Usage:
-  tapnow-remote <command> [options]
+  pocketagents-plugin-tapnow <command> [options]
 
 Commands:
   setup       Configure TapNow region, upload folder allowlist, and isolated Chrome
@@ -154,7 +154,7 @@ Setup options:
   --dir <path>               Allowed upload directory (repeatable)
   --mode <isolated|auto-connect>  Browser mode (default: isolated)
   --headless / --no-headless Run isolated Chrome headless (default: false)
-  --install-antigravity      Install/update plugin in ~/.gemini/config/plugins/tapnow-remote
+  --install-antigravity      Install/update plugin in ~/.gemini/config/plugins/tapnow
   --skip-login               Skip launching isolated Chrome login window
   -y, --yes                  Non-interactive mode (accept defaults/flags)
 
@@ -241,7 +241,7 @@ async function runSetup(flags) {
   }
 
   try {
-    console.log(`\n🎬 tapnow-remote v${readPkgVersion()} — Cross-Platform Setup\n`)
+    console.log(`\n🎬 pocketagents-plugin-tapnow (TapNow Studio) v${readPkgVersion()} — Cross-Platform Setup\n`)
 
     const regionInput = flags.region
       || (await ask('1) TapNow region? ("global" for tapnow.ai, "cn" for tapnow.media)', existing.region))
@@ -316,16 +316,16 @@ async function runSetup(flags) {
       if (shouldLogin) {
         await runLogin(config)
       } else {
-        console.log(`\nℹ️  Whenever you want automatic MP4 uploads, run once:\n   tapnow-remote login\n`)
+        console.log(`\nℹ️  Whenever you want automatic MP4 uploads, run once:\n   pocketagents-plugin-tapnow login\n`)
       }
     }
 
     const regionInfo = getRegionInfo(config.region)
     console.log('Next steps:')
     console.log(`  • Antigravity : Open Plugins → Installed → TapNow Studio → Authenticate (${regionInfo.mcpUrl})`)
-    console.log('  • Claude Code : /plugin marketplace add oscarka/tapnow-remote && /plugin install tapnow-remote@tapnow-remote')
-    console.log('  • Codex       : Add oscarka/tapnow-remote in /plugins')
-    console.log(`  • PocketAgents: Optional mobile quick-panel → run "tapnow-remote panel" and add http://127.0.0.1:${config.panelPort} in Settings → External Plugins\n`)
+    console.log('  • Claude Code : /plugin marketplace add oscarka/pocketagents-plugin-tapnow && /plugin install pocketagents-plugin-tapnow@pocketagents-plugin-tapnow')
+    console.log('  • Codex       : Add oscarka/pocketagents-plugin-tapnow in /plugins')
+    console.log(`  • PocketAgents: Install directly from phone via https://github.com/oscarka/pocketagents-plugin-tapnow (or run "pocketagents-plugin-tapnow panel" on port ${config.panelPort})\n`)
   } finally {
     if (rl) rl.close()
   }

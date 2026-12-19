@@ -1,15 +1,16 @@
 {
-  "name": "tapnow-remote",
-  "version": "0.1.0",
-  "description": "Cross-platform TapNow Studio plugin for Claude Code, Antigravity, Codex & PocketAgents — official TapNow MCP + isolated Chrome MP4 uploader + cost-guarded production SOP.",
+  "name": "pocketagents-plugin-tapnow",
+  "version": "0.2.1",
+  "description": "Official PocketAgents plugin for TapNow Studio (also works with Claude Code, Antigravity & Codex) — official TapNow MCP + isolated Chrome MP4 uploader + cost-guarded production SOP.",
   "author": {
     "name": "oscarka",
     "url": "https://github.com/oscarka"
   },
-  "homepage": "https://github.com/oscarka/tapnow-remote",
-  "repository": "https://github.com/oscarka/tapnow-remote",
+  "homepage": "https://github.com/oscarka/pocketagents-plugin-tapnow",
+  "repository": "https://github.com/oscarka/pocketagents-plugin-tapnow",
   "license": "MIT",
   "keywords": [
+    "pocketagents-plugin",
     "tapnow",
     "pocketagents",
     "mcp",

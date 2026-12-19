@@ -1,11 +1,11 @@
 {
-  "name": "tapnow-remote",
+  "name": "pocketagents-plugin-tapnow",
   "interface": {
     "displayName": "TapNow Studio"
   },
   "plugins": [
     {
-      "name": "tapnow-remote",
+      "name": "pocketagents-plugin-tapnow",
       "source": {
         "source": "local",
         "path": "./"

@@ -4,7 +4,10 @@
   "name": "TapNow Studio",
   "shortLabel": "🎬 TapNow",
   "icon": "🎬",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "author": "oscarka",
+  "homepage": "https://github.com/oscarka/pocketagents-plugin-tapnow",
+  "repository": "https://github.com/oscarka/pocketagents-plugin-tapnow",
   "description": "手机端 TapNow 可视化创作工作台：自动核价与余额对比、视频/出图参数选型、图片与 MP4 素材直传入库，并自动同步安装电脑端 TapNow 技能、官方 MCP 与本地 MP4 上传小组件。",
   "toolSubscriptions": [
     "tapnow",

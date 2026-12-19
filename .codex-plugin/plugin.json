@@ -1,15 +1,16 @@
 {
-  "name": "tapnow-remote",
-  "version": "0.1.0",
-  "description": "Cross-platform TapNow Studio plugin for Codex, Antigravity, Claude Code & PocketAgents — official TapNow MCP + isolated Chrome MP4 uploader + mobile PocketAgents v1.1 panel.",
+  "name": "pocketagents-plugin-tapnow",
+  "version": "0.2.1",
+  "description": "Official PocketAgents plugin for TapNow Studio — official TapNow MCP + isolated Chrome MP4 uploader + PocketAgents mobile studio panel.",
   "author": {
     "name": "oscarka",
     "url": "https://github.com/oscarka"
   },
-  "homepage": "https://github.com/oscarka/tapnow-remote",
-  "repository": "https://github.com/oscarka/tapnow-remote",
+  "homepage": "https://github.com/oscarka/pocketagents-plugin-tapnow",
+  "repository": "https://github.com/oscarka/pocketagents-plugin-tapnow",
   "license": "MIT",
   "keywords": [
+    "pocketagents-plugin",
     "tapnow",
     "pocketagents",
     "mcp",
@@ -19,14 +20,14 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "TapNow Studio",
-    "shortDescription": "Cross-platform TapNow MCP + MP4 uploader",
-    "longDescription": "Automate TapNow image and video generation from any Mac, Windows, or Linux machine — combines official TapNow MCP, an isolated Chrome profile for local MP4 uploads, cost-guarded SOPs, and an optional PocketAgents mobile control panel.",
+    "shortDescription": "PocketAgents TapNow Studio + MCP + MP4 uploader",
+    "longDescription": "Automate TapNow image and video generation from your phone or any Mac, Windows, or Linux machine — combines official TapNow MCP, an isolated Chrome profile for local MP4 uploads, cost-guarded SOPs, and the PocketAgents mobile studio drawer.",
     "developerName": "oscarka",
     "category": "Creative & Media",
     "capabilities": [
       "Interactive"
     ],
-    "websiteURL": "https://github.com/oscarka/tapnow-remote",
+    "websiteURL": "https://github.com/oscarka/pocketagents-plugin-tapnow",
     "brandColor": "#38BDF8",
     "composerIcon": "./assets/logo.svg",
     "logo": "./assets/logo.svg",
